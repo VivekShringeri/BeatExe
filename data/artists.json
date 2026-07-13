@@ -1,0 +1,166 @@
+[
+  {
+    "id": "art_pink_floyd",
+    "slug": "pink-floyd",
+    "name": "Pink Floyd",
+    "location": "London, UK",
+    "genreIds": ["journey_prog"],
+    "bio": "The foundation. Masters of atmosphere, storytelling, and emotion over pure technicality. The gateway into concept-driven music."
+  },
+  {
+    "id": "art_king_crimson",
+    "slug": "king-crimson",
+    "name": "King Crimson",
+    "location": "London, UK",
+    "genreIds": ["journey_prog"],
+    "bio": "The adjacent step. Where Pink Floyd focused on atmosphere, King Crimson introduced intense, unpredictable, and intricate structures."
+  },
+  {
+    "id": "art_porcupine_tree",
+    "slug": "porcupine-tree",
+    "name": "Porcupine Tree",
+    "location": "Hemel Hempstead, UK",
+    "genreIds": ["journey_prog"],
+    "bio": "The unexpected modern evolution. Led by Steven Wilson, blending classic prog-rock sensibilities with heavy alternative riffs and melancholic dream pop."
+  }
+
+  ,{
+    "id": "art_seedhe_maut",
+    "slug": "seedhe-maut",
+    "name": "Seedhe Maut",
+    "location": "New Delhi, India",
+    "genreIds": ["journey_dhh"],
+    "bio": "The absolute pinnacle of elite penmanship and back-and-forth chemistry in the DHH scene. Unfiltered cultural storytelling."
+  },
+  {
+    "id": "art_divine",
+    "slug": "divine",
+    "name": "DIVINE",
+    "location": "Mumbai, India",
+    "genreIds": ["journey_dhh"],
+    "bio": "The voice of the streets. Brought the authentic sound, struggle, and atmosphere of the underground into the global spotlight."
+  },
+  {
+    "id": "art_nfak",
+    "slug": "nusrat-fateh-ali-khan",
+    "name": "Nusrat Fateh Ali Khan",
+    "location": "Faisalabad, Pakistan",
+    "genreIds": ["journey_sufi_bolly"],
+    "bio": "The gateway to the divine. A spiritual force whose vocal power bridges the gap between traditional Qawwali and global consciousness."
+  },
+  {
+    "id": "art_ar_rahman",
+    "slug": "ar-rahman",
+    "name": "A.R. Rahman",
+    "location": "Chennai, India",
+    "genreIds": ["journey_sufi_bolly"],
+    "bio": "A cinematic genius. Masters the art of weaving complex traditional Indian classical and Sufi influences into modern atmospheric masterpieces."
+  },
+  {
+    "id": "art_pritam",
+    "slug": "pritam",
+    "name": "Pritam",
+    "location": "Kolkata, India",
+    "genreIds": ["journey_sufi_bolly"],
+    "bio": "The architect of some of the most emotionally important and nostalgic melodies in the modern cinematic landscape."
+  }
+
+  ,{
+    "id": "art_eagles",
+    "slug": "eagles",
+    "name": "Eagles",
+    "location": "Los Angeles, USA",
+    "genreIds": ["journey_classic_rock"],
+    "bio": "Masters of the narrative. Their music isn't just sound; it's a specific, undeniable atmosphere and a masterclass in world-building."
+  },
+  {
+    "id": "art_bob_dylan",
+    "slug": "bob-dylan",
+    "name": "Bob Dylan",
+    "location": "Minnesota, USA",
+    "genreIds": ["journey_classic_rock"],
+    "bio": "The ultimate lyricist and storyteller. Documenting history and cultural shifts through pure, unfiltered acoustic poetry."
+  },
+  {
+    "id": "art_mano_murthy",
+    "slug": "mano-murthy",
+    "name": "Mano Murthy",
+    "location": "Bengaluru, India",
+    "genreIds": ["journey_kannada_melody"],
+    "bio": "The architect of a massive melodic renaissance. His compositions are purely driven by emotion and carry immense nostalgic weight."
+  },
+  {
+    "id": "art_v_harikrishna",
+    "slug": "v-harikrishna",
+    "name": "V. Harikrishna",
+    "location": "Bengaluru, India",
+    "genreIds": ["journey_kannada_melody"],
+    "bio": "A maestro who defined the sonic landscape of an entire generation, blending high energy with deep, resonant emotional tracks."
+  }
+,{
+    "id": "art_radiohead",
+    "slug": "radiohead",
+    "name": "Radiohead",
+    "location": "Oxfordshire, UK",
+    "genreIds": ["journey_indie"],
+    "bio": "Pioneers of atmospheric, emotionally complex music. They bridge the gap between pure alternative rock and deeply experimental, melancholic soundscapes."
+  },
+  {
+    "id": "art_the_local_train",
+    "slug": "the-local-train",
+    "name": "The Local Train",
+    "location": "New Delhi, India",
+    "genreIds": ["journey_indie"],
+    "bio": "The defining sound of modern Indian indie rock. Their music is raw, deeply nostalgic, and poetic, anchoring some of the most emotional moments in the local scene."
+  },
+  {
+    "id": "art_nas",
+    "slug": "nas",
+    "name": "Nas",
+    "location": "New York, USA",
+    "genreIds": ["journey_us_hiphop"],
+    "bio": "The ultimate street poet. His raw storytelling and unparalleled lyricism set the absolute gold standard for East Coast Boom Bap culture."
+  },
+  {
+    "id": "art_kendrick_lamar",
+    "slug": "kendrick-lamar",
+    "name": "Kendrick Lamar",
+    "location": "Compton, USA",
+    "genreIds": ["journey_us_hiphop"],
+    "bio": "The modern architect of hip-hop. He blends complex jazz influences with unmatched conceptual storytelling and historical weight."
+  }
+,{
+    "id": "art_coldplay",
+    "slug": "coldplay",
+    "name": "Coldplay",
+    "location": "London, UK",
+    "genreIds": ["journey_indie", "journey_singles"],
+    "bio": "Masters of stadium-sized emotion. Their melodies capture a very specific, warm nostalgia that feels universally understood yet deeply personal."
+  },
+  {
+    "id": "art_lord_huron",
+    "slug": "lord-huron",
+    "name": "Lord Huron",
+    "location": "Los Angeles, USA",
+    "genreIds": ["journey_indie", "journey_singles"],
+    "bio": "Cinematic and haunting. Their music feels like wandering through an endless, melancholic forest holding onto a ghost."
+  },
+  {
+    "id": "art_passenger",
+    "slug": "passenger",
+    "name": "Passenger",
+    "location": "Brighton, UK",
+    "genreIds": ["journey_indie", "journey_singles"],
+    "bio": "Pure acoustic storytelling. Capturing the feeling of holding on and letting go, using nothing but a fragile vocal and a guitar."
+  },
+  {
+    "id": "art_sasha_alex_sloan",
+    "slug": "sasha-alex-sloan",
+    "name": "Sasha Alex Sloan",
+    "location": "Boston, USA",
+    "genreIds": ["journey_indie", "journey_singles"],
+    "bio": "Raw, deeply vulnerable songwriting. Her voice perfectly carries the weight of quiet, lonely moments and silent heartbreak."
+  }
+
+  
+]

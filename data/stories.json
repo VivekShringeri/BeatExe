@@ -1,0 +1,24 @@
+[
+  {
+    "id": "story_prog_pipeline",
+    "slug": "prog-rock-pipeline",
+    "title": "The Progressive Pipeline",
+    "subtitle": "Familiar ➔ Adjacent ➔ Unexpected",
+    "date": "2026-07-12",
+    "author": "Vivek Shringeri",
+    "coverImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "content": "<div class='pipeline-container'><div class='pipeline-step'><h3>Pink Floyd</h3><p>The Familiar • Pure atmospheric storytelling</p></div><div class='pipeline-arrow'>↓</div><div class='pipeline-step'><h3>King Crimson</h3><p>The Adjacent • Intense, unpredictable structures</p></div><div class='pipeline-arrow'>↓</div><div class='pipeline-step'><h3>Neu! & Can</h3><p>The Bridge • Hypnotic Krautrock rhythms</p></div><div class='pipeline-arrow'>↓</div><div class='pipeline-step'><h3>Porcupine Tree</h3><p>The Unexpected • Modern melancholic riffs</p></div></div>"
+  }
+
+  ,{
+    "id": "story_dhh_pipeline",
+    "slug": "boom-bap-to-dhh",
+    "title": "The Street Poetry Pipeline",
+    "subtitle": "Familiar ➔ Adjacent ➔ Unexpected",
+    "date": "2026-07-12",
+    "author": "Omkar",
+"coverImage": "https://images.unsplash.com/photo-1517230878791-4d28214057c2?auto=format&fit=crop&w=1200&q=80",
+    "content": "<div class='pipeline-container'><div class='pipeline-step'><h3>Nas</h3><p>The Familiar • 90s Boom-Bap & Raw Storytelling</p></div><div class='pipeline-arrow'>↓</div><div class='pipeline-step'><h3>DJ Premier</h3><p>The Adjacent • Gritty Production Architecture</p></div><div class='pipeline-arrow'>↓</div><div class='pipeline-step'><h3>DIVINE</h3><p>The Bridge • The Voice of the Mumbai Streets</p></div><div class='pipeline-arrow'>↓</div><div class='pipeline-step'><h3>Seedhe Maut</h3><p>The Unexpected • Elite Penmanship & Next-Gen DHH</p></div></div>"
+  }
+
+]

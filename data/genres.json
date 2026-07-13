@@ -1,0 +1,76 @@
+[
+  {
+    "id": "journey_prog",
+    "slug": "prog-rock-pipeline",
+    "name": "The Progressive Pipeline",
+    "eraId": "era_1970s_to_present",
+    "description": "Tracing atmospheric, concept-driven rock from its 70s pioneers to modern cinematic soundscapes.",
+    "parentGenreIds": []
+  }
+
+  ,{
+    "id": "journey_dhh",
+    "slug": "desi-hip-hop",
+    "name": "DHH: The Underground",
+    "eraId": "era_modern",
+    "description": "Raw storytelling, local culture, and explosive flows from the streets to the mainstream.",
+    "parentGenreIds": []
+  },
+  {
+    "id": "journey_sufi_bolly",
+    "slug": "sufi-bollywood-core",
+    "name": "Spiritual & Cinematic Resonance",
+    "eraId": "era_timeless",
+    "description": "Music driven purely by emotion, spiritual connection, and atmospheric storytelling.",
+    "parentGenreIds": []
+  }
+
+  ,{
+    "id": "journey_classic_rock",
+    "slug": "classic-rock-foundations",
+    "name": "The Foundations of Rock",
+    "eraId": "era_60s_70s",
+    "description": "Timeless storytelling, raw analog instrumentation, and the historical bedrock of modern music.",
+    "parentGenreIds": []
+  },
+  {
+    "id": "journey_kannada_melody",
+    "slug": "kannada-cinematic-soul",
+    "name": "Kannada Cinematic Soul",
+    "eraId": "era_2000s",
+    "description": "Deeply nostalgic and emotionally heavy melodies from the heart of Karnataka. Pure emotional anchors.",
+    "parentGenreIds": []
+  }
+
+
+
+  ,{
+    "id": "journey_indie",
+    "slug": "indie-alternative-melancholy",
+    "name": "Indie & Alternative Melancholy",
+    "eraId": "era_modern",
+    "description": "Atmospheric, introspective, and emotionally raw soundscapes spanning global and local indie scenes.",
+    "parentGenreIds": []
+  },
+  {
+    "id": "journey_us_hiphop",
+    "slug": "us-hiphop-foundations",
+    "name": "The US Hip-Hop Foundations",
+    "eraId": "era_90s_to_present",
+    "description": "The foundational poets and architects of global rap, from East Coast Boom Bap to modern conceptual storytelling.",
+    "parentGenreIds": []
+  }
+,{
+    "id": "journey_singles",
+    "slug": "emotional-anchors",
+    "name": "Emotional Anchors & Anthems",
+    "eraId": "era_timeless",
+    "description": "Standalone tracks that hold massive emotional weight, specific memories, and pure nostalgia.",
+    "parentGenreIds": []
+  }
+
+
+
+
+]
+

@@ -1,0 +1,188 @@
+[
+  {
+    "id": "alb_dark_side",
+    "slug": "dark-side-of-the-moon",
+    "title": "The Dark Side of the Moon",
+    "artistId": "art_pink_floyd",
+    "releaseYear": 1973,
+    "genreIds": ["journey_prog"],
+    "isEssential": true
+  },
+  {
+    "id": "alb_crimson_king",
+    "slug": "in-the-court-of-the-crimson-king",
+    "title": "In the Court of the Crimson King",
+    "artistId": "art_king_crimson",
+    "releaseYear": 1969,
+    "genreIds": ["journey_prog"],
+    "isEssential": true
+  },
+  {
+    "id": "alb_in_absentia",
+    "slug": "in-absentia",
+    "title": "In Absentia",
+    "artistId": "art_porcupine_tree",
+    "releaseYear": 2002,
+    "genreIds": ["journey_prog"],
+    "isEssential": true
+  }
+
+
+  ,{
+    "id": "rec_nayaan",
+    "slug": "nayaab",
+    "title": "Nayaab",
+    "artistId": "art_seedhe_maut",
+    "releaseYear": 2022,
+    "genreIds": ["journey_dhh"],
+    "isEssential": true
+  },
+  {
+    "id": "rec_punya_paap",
+    "slug": "punya-paap",
+    "title": "Punya Paap",
+    "artistId": "art_divine",
+    "releaseYear": 2020,
+    "genreIds": ["journey_dhh"],
+    "isEssential": true
+  },
+  {
+    "id": "rec_kun_faya_kun",
+    "slug": "kun-faya-kun",
+    "title": "Kun Faya Kun (Essential Anthem)",
+    "artistId": "art_ar_rahman",
+    "releaseYear": 2011,
+    "genreIds": ["journey_sufi_bolly"],
+    "isEssential": true
+  },
+  {
+    "id": "rec_kabira",
+    "slug": "kabira",
+    "title": "Kabira (Essential Anthem)",
+    "artistId": "art_pritam",
+    "releaseYear": 2013,
+    "genreIds": ["journey_sufi_bolly"],
+    "isEssential": true
+  }
+
+
+  ,{
+    "id": "rec_hotel_california",
+    "slug": "hotel-california",
+    "title": "Hotel California (Essential Anthem)",
+    "artistId": "art_eagles",
+    "releaseYear": 1976,
+    "genreIds": ["journey_classic_rock"],
+    "isEssential": true
+  },
+  {
+    "id": "rec_times_changin",
+    "slug": "the-times-they-are-a-changin",
+    "title": "The Times They Are A-Changin'",
+    "artistId": "art_bob_dylan",
+    "releaseYear": 1964,
+    "genreIds": ["journey_classic_rock"],
+    "isEssential": true
+  },
+  {
+    "id": "rec_mungaru_male",
+    "slug": "mungaru-male",
+    "title": "Mungaru Male (Original Motion Picture Soundtrack)",
+    "artistId": "art_mano_murthy",
+    "releaseYear": 2006,
+    "genreIds": ["journey_kannada_melody"],
+    "isEssential": true
+  },
+  {
+    "id": "rec_gaalipata",
+    "slug": "gaalipata",
+    "title": "Gaalipata (Original Motion Picture Soundtrack)",
+    "artistId": "art_mano_murthy",
+    "releaseYear": 2008,
+    "genreIds": ["journey_kannada_melody"],
+    "isEssential": true
+  },
+  {
+    "id": "rec_jackie",
+    "slug": "jackie",
+    "title": "Jackie (Original Motion Picture Soundtrack)",
+    "artistId": "art_v_harikrishna",
+    "releaseYear": 2010,
+    "genreIds": ["journey_kannada_melody"],
+    "isEssential": true
+  }
+,{
+    "id": "rec_ok_computer",
+    "slug": "ok-computer",
+    "title": "OK Computer",
+    "artistId": "art_radiohead",
+    "releaseYear": 1997,
+    "genreIds": ["journey_indie"],
+    "isEssential": true
+  },
+  {
+    "id": "rec_aalas_ka_pedh",
+    "slug": "aalas-ka-pedh",
+    "title": "Aalas Ka Pedh",
+    "artistId": "art_the_local_train",
+    "releaseYear": 2015,
+    "genreIds": ["journey_indie"],
+    "isEssential": true
+  },
+  {
+    "id": "rec_illmatic",
+    "slug": "illmatic",
+    "title": "Illmatic",
+    "artistId": "art_nas",
+    "releaseYear": 1994,
+    "genreIds": ["journey_us_hiphop"],
+    "isEssential": true
+  },
+  {
+    "id": "rec_tpab",
+    "slug": "to-pimp-a-butterfly",
+    "title": "To Pimp a Butterfly",
+    "artistId": "art_kendrick_lamar",
+    "releaseYear": 2015,
+    "genreIds": ["journey_us_hiphop"],
+    "isEssential": true
+  }
+
+  ,{
+    "id": "rec_yellow",
+    "slug": "yellow-single",
+    "title": "Yellow (Single)",
+    "artistId": "art_coldplay",
+    "releaseYear": 2000,
+    "genreIds": ["journey_singles"],
+    "isEssential": true
+  },
+  {
+    "id": "rec_night_we_met",
+    "slug": "the-night-we-met-single",
+    "title": "The Night We Met (Single)",
+    "artistId": "art_lord_huron",
+    "releaseYear": 2015,
+    "genreIds": ["journey_singles"],
+    "isEssential": true
+  },
+  {
+    "id": "rec_let_her_go",
+    "slug": "let-her-go-single",
+    "title": "Let Her Go (Single)",
+    "artistId": "art_passenger",
+    "releaseYear": 2012,
+    "genreIds": ["journey_singles"],
+    "isEssential": true
+  },
+  {
+    "id": "rec_dancing_ghost",
+    "slug": "dancing-with-your-ghost-single",
+    "title": "Dancing With Your Ghost (Single)",
+    "artistId": "art_sasha_alex_sloan",
+    "releaseYear": 2019,
+    "genreIds": ["journey_singles"],
+    "isEssential": true
+  }
+
+]
